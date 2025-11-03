@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover upcoming basketball events, tournaments, camps, and community activities with Force in the Community">
+    <title>Events | Force in the Community</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Custom Portsmouth Force fonts loaded via styles.css -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/force-logo.png" alt="Force in the Community" class="logo-image">
+                        <div class="logo-text-fallback">
+                            <span class="logo-text">FORCE</span>
+                            <span class="logo-subtext">in the Community</span>
+                        </div>
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="events.html" class="active">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 class="page-title">Events & Calendar</h1>
+            <p class="page-subtitle">Join us for exciting basketball events and community activities</p>
+        </div>
+    </section>
+
+    <!-- Event Filters -->
+    <section class="event-filters">
+        <div class="container">
+            <div class="filters-wrapper">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="tournament">Tournaments</button>
+                <button class="filter-btn" data-filter="camp">Camps</button>
+                <button class="filter-btn" data-filter="community">Community</button>
+                <button class="filter-btn" data-filter="workshop">Workshops</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section class="events-section">
+        <div class="container">
+            <h2 class="section-title">Our Events & Programmes</h2>
+
+            <!-- Event Cards -->
+            <div class="events-grid">
+                <!-- Event 1: Force League - FEATURED -->
+                <div class="event-card featured" data-category="tournament" style="border: 3px solid #FDD600; background: linear-gradient(135deg, rgba(14, 17, 60, 0.05) 0%, rgba(253, 214, 0, 0.05) 100%);">
+                    <div class="event-date">
+                        <div class="date-box" style="background: linear-gradient(135deg, #0E113C 0%, #FDD600 100%);">
+                            <span class="date-day" style="color: #fff;">EVERY</span>
+                            <span class="date-month" style="color: #fff;">SATURDAY</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-category tournament" style="background: #FDD600; color: #0E113C;">⭐ Featured League</div>
+                        <h3 style="color: #0E113C; font-size: 1.8rem;">Force League</h3>
+                        <p style="font-size: 1.05rem; line-height: 1.7;"><strong>A safe, supportive environment where everyone belongs.</strong> Our Force League welcomes players of all skill levels – from complete beginners to experienced athletes. We've created the most encouraging and inclusive basketball league in Portsmouth, where the focus is on personal growth, building confidence, and having fun whilst developing skills.</p>
+
+                        <div style="background: rgba(253, 214, 0, 0.1); padding: 15px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #FDD600;">
+                            <p style="margin: 0; font-weight: 600; color: #0E113C;">✓ All skill levels welcome – no experience required<br>
+                            ✓ Safe, supportive, and encouraging environment<br>
+                            ✓ Age groups: U8 | U10 | U12 | U14 | U16<br>
+                            ✓ Making basketball accessible to everyone</p>
+                        </div>
+
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>Every Saturday | Various Times</span>
+                            </div>
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Portsmouth Sports Centre</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-small" style="background: linear-gradient(135deg, #0E113C 0%, #FDD600 100%); font-weight: 600;">Join Force League Today</a>
+                    </div>
+                </div>
+
+                <!-- Event 2: School Basketball Tournament -->
+                <div class="event-card" data-category="tournament">
+                    <div class="event-date">
+                        <div class="date-box">
+                            <span class="date-day">ANNUAL</span>
+                            <span class="date-month">EVENT</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-category tournament">Tournament</div>
+                        <h3>Secondary Schools Basketball Tournament</h3>
+                        <p>Annual inter-school tournament for secondary schools. Building on the success of our primary schools tournament, this exciting competition brings together the best secondary school teams in the region.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>Annually | Full Day Event</span>
+                            </div>
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Main Sports Arena</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-small">School Registration</a>
+                    </div>
+                </div>
+
+                <!-- Event 3: Basketball Camps -->
+                <div class="event-card" data-category="camp">
+                    <div class="event-date">
+                        <div class="date-box">
+                            <span class="date-day">ALL</span>
+                            <span class="date-month">HOLIDAYS</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-category camp">Holiday Camps</div>
+                        <h3>Basketball Holiday Camps</h3>
+                        <p>Intensive basketball camps running during every school holiday. Coached by Portsmouth Force national league coaches and players. Perfect for all abilities looking to improve their game whilst having fun.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>Half Term & School Holidays</span>
+                            </div>
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Multiple Venues</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-small">Book Your Place</a>
+                    </div>
+                </div>
+
+                <!-- Event 4: Elite Performance Academy -->
+                <div class="event-card" data-category="camp">
+                    <div class="event-date">
+                        <div class="date-box">
+                            <span class="date-day">INVITE</span>
+                            <span class="date-month">ONLY</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-category camp">Elite Academy</div>
+                        <h3>Elite Performance Academy</h3>
+                        <p>Our premier programme for high-performing players. Invitation-only intensive training with Portsmouth Force national league coaches and players. Focused on advanced skills, tactical development, and elite-level preparation.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>By Invitation | Year-Round</span>
+                            </div>
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Elite Training Facility</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-small">Enquire About Selection</a>
+                    </div>
+                </div>
+
+                <!-- Event 5: Basketball Birthday Parties -->
+                <div class="event-card" data-category="community">
+                    <div class="event-date">
+                        <div class="date-box">
+                            <span class="date-day">ON</span>
+                            <span class="date-month">DEMAND</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-category community">Birthday Parties</div>
+                        <h3>Basketball Birthday Parties</h3>
+                        <p>Make your child's birthday unforgettable with a basketball-themed party! Professional coaching, games, competitions, and fun activities. Available for all ages and skill levels. Everything organised for you.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>Flexible Scheduling | 2-Hour Sessions</span>
+                            </div>
+                            <div class="event-detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Various Venues Available</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-small">Book a Party</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section class="calendar-section">
+        <div class="container">
+            <h2 class="section-title">Events Calendar</h2>
+            <p class="section-subtitle">Stay updated with all our upcoming activities</p>
+            <div class="calendar-wrapper">
+                <div class="calendar-header">
+                    <button class="calendar-nav" id="prevMonth">&lt;</button>
+                    <h3 id="currentMonth">March 2025</h3>
+                    <button class="calendar-nav" id="nextMonth">&gt;</button>
+                </div>
+                <div class="calendar-grid">
+                    <div class="calendar-day-header">Sun</div>
+                    <div class="calendar-day-header">Mon</div>
+                    <div class="calendar-day-header">Tue</div>
+                    <div class="calendar-day-header">Wed</div>
+                    <div class="calendar-day-header">Thu</div>
+                    <div class="calendar-day-header">Fri</div>
+                    <div class="calendar-day-header">Sat</div>
+
+                    <!-- Calendar days will be populated by JavaScript -->
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day">1</div>
+                    <div class="calendar-day">2</div>
+                    <div class="calendar-day">3</div>
+                    <div class="calendar-day">4</div>
+                    <div class="calendar-day">5</div>
+                    <div class="calendar-day">6</div>
+                    <div class="calendar-day">7</div>
+                    <div class="calendar-day">8</div>
+                    <div class="calendar-day">9</div>
+                    <div class="calendar-day">10</div>
+                    <div class="calendar-day">11</div>
+                    <div class="calendar-day">12</div>
+                    <div class="calendar-day">13</div>
+                    <div class="calendar-day">14</div>
+                    <div class="calendar-day has-event">15<span class="event-dot"></span></div>
+                    <div class="calendar-day">16</div>
+                    <div class="calendar-day">17</div>
+                    <div class="calendar-day">18</div>
+                    <div class="calendar-day">19</div>
+                    <div class="calendar-day">20</div>
+                    <div class="calendar-day">21</div>
+                    <div class="calendar-day">22</div>
+                    <div class="calendar-day">23</div>
+                    <div class="calendar-day">24</div>
+                    <div class="calendar-day">25</div>
+                    <div class="calendar-day">26</div>
+                    <div class="calendar-day">27</div>
+                    <div class="calendar-day">28</div>
+                    <div class="calendar-day">29</div>
+                    <div class="calendar-day">30</div>
+                    <div class="calendar-day">31</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Types Info -->
+    <section class="event-types">
+        <div class="container">
+            <h2 class="section-title">Types of Events</h2>
+            <div class="event-types-grid">
+                <div class="event-type-card">
+                    <div class="event-type-icon">🏆</div>
+                    <h3>Tournaments</h3>
+                    <p>Competitive tournaments and leagues for all age groups, from local competitions to regional championships.</p>
+                </div>
+                <div class="event-type-card">
+                    <div class="event-type-icon">🏕️</div>
+                    <h3>Skills Camps</h3>
+                    <p>Intensive training camps during school holidays focused on rapid skill development and basketball fundamentals.</p>
+                </div>
+                <div class="event-type-card">
+                    <div class="event-type-icon">🎉</div>
+                    <h3>Community Events</h3>
+                    <p>Free family-friendly events designed to bring communities together through basketball and fun activities.</p>
+                </div>
+                <div class="event-type-card">
+                    <div class="event-type-icon">📚</div>
+                    <h3>Workshops</h3>
+                    <p>Educational workshops for players, coaches, and parents covering various aspects of basketball and development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Never Miss an Event</h2>
+                <p>Subscribe to our newsletter to receive updates about upcoming events, programmes, and opportunities.</p>
+                <form class="newsletter-form" id="newsletterForm" action="https://formsubmit.co/community.portsmouthforce@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="Newsletter Subscription - Force in the Community">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="box">
+                    <input type="email" name="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Want to Host an Event?</h2>
+                <p>Interested in partnering with us or hosting an event? Let's talk about how we can work together.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">Get in Touch</a>
+                    <a href="programmes.html" class="btn btn-outline btn-large">View Programmes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Force in the Community</h3>
+                    <p>Building stronger communities through basketball, one player at a time.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/people/Force-in-the-Community/61576784304159/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/forceitc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programmes.html">Programmes</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Volunteer</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">Partner With Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>Email: community.portsmouthforce@gmail.com</li>
+                        <li>Phone: N/A</li>
+                        <li>Address: Portsmouth, United Kingdom</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Force in the Community. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
